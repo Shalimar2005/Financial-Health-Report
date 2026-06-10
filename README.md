@@ -30,8 +30,4 @@ This Power BI dashboard provides insights into personal financial performance by
 - Total Savings: 5M
 - Debt: 30M
 
-## Note
-The dataset contains limited records for 2026, which may affect trend visualizations.
 
-## Author
-Crazy
